@@ -1,0 +1,53 @@
+/* إعدادات أساسية للصفحة */
+body {
+    margin: 0;
+    overflow: hidden; /* إخفاء أشرطة التمرير */
+    background-color: #87ceeb; /* خلفية زرقاء سماوية */
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10+ */
+    user-select: none; /* القياسي */
+}
+
+/* حاوية أزرار التحكم الرئيسية */
+.controls {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* منع التكبير عند اللمس المزدوج */
+.controls button {
+    touch-action: manipulation;
+}
+
+/* تصميم الأزرار */
+.controls button {
+    background-color: rgba(0, 0, 0, 0.5); /* خلفية سوداء شبه شفافة */
+    color: white; /* نص أبيض */
+    border: none;
+    border-radius: 50%; /* حواف دائرية تمامًا */
+    width: 60px;
+    height: 60px;
+    font-size: 24px; /* حجم الخط */
+    padding: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+/* حاويات الأزرار الفرعية */
+.left-controls, .right-controls {
+    display: flex;
+}
+
+/* إخفاء أزرار التحكم على الشاشات الكبيرة */
+@media (min-width: 769px) {
+    .controls {
+        display: none;
+    }
+}
